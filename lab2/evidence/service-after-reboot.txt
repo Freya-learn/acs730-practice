@@ -1,0 +1,21 @@
+enabled
+● acs730-web.service - ACS730 Lab 2 demo web application
+     Loaded: loaded (/etc/systemd/system/acs730-web.service; enabled; preset: disabled)
+     Active: active (running) since Thu 2026-12-17 03:33:42 UTC; 4min 21s ago
+   Main PID: 1891 (python3)
+      Tasks: 1 (limit: 1060)
+     Memory: 9.8M
+        CPU: 143ms
+     CGroup: /system.slice/acs730-web.service
+             └─1891 /usr/bin/python3 -m http.server 80 --directory /opt/acs730-web
+
+Dec 17 03:34:28 ip-172-31-20-178.ec2.internal python3[1891]: 216.180.246.144 - - [17/Dec/2026 03:34:28] code 404, message File not found
+Dec 17 03:34:28 ip-172-31-20-178.ec2.internal python3[1891]: 216.180.246.144 - - [17/Dec/2026 03:34:28] "GET /login HTTP/1.1" 404 -
+Dec 17 03:34:31 ip-172-31-20-178.ec2.internal python3[1891]: 216.180.246.144 - - [17/Dec/2026 03:34:31] code 404, message File not found
+Dec 17 03:34:31 ip-172-31-20-178.ec2.internal python3[1891]: 216.180.246.144 - - [17/Dec/2026 03:34:31] "GET /manage/account/login HTTP/1.1" 404 -
+Dec 17 03:34:32 ip-172-31-20-178.ec2.internal python3[1891]: 216.180.246.144 - - [17/Dec/2026 03:34:32] code 404, message File not found
+Dec 17 03:34:32 ip-172-31-20-178.ec2.internal python3[1891]: 216.180.246.144 - - [17/Dec/2026 03:34:32] "GET /admin/index.html HTTP/1.1" 404 -
+Dec 17 03:34:34 ip-172-31-20-178.ec2.internal python3[1891]: 216.180.246.144 - - [17/Dec/2026 03:34:34] "GET /index.html HTTP/1.1" 200 -
+Dec 17 03:34:38 ip-172-31-20-178.ec2.internal python3[1891]: 216.180.246.144 - - [17/Dec/2026 03:34:38] code 404, message File not found
+Dec 17 03:34:38 ip-172-31-20-178.ec2.internal python3[1891]: 216.180.246.144 - - [17/Dec/2026 03:34:38] "GET /+CSCOE+/logon.html HTTP/1.1" 404 -
+Dec 17 03:36:09 ip-172-31-20-178.ec2.internal python3[1891]: 34.203.229.247 - - [17/Dec/2026 03:36:09] "GET / HTTP/1.1" 200 -
