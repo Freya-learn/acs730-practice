@@ -98,7 +98,7 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
       - env:
-          IMAGE: ghcr.io/${{ steps.owner.outputs.lc }}/acs730-lab4
+          IMAGE: ghcr.io/${{ steps.owner.outputs.lc }}/acs730-practice-lab4
         run: |
           TAG="sha-${GITHUB_SHA::12}"
           docker build -t "$IMAGE:$TAG" lab4/
